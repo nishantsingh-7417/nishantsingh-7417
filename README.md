@@ -1,8 +1,7 @@
 <div align="center">
 
 ![Matrix Header](https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=200&section=header&text=Nishant%20Singh&fontSize=50&fontColor=00FF41&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Code%20Ninja%20🥷&descAlignY=55&descSize=18)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%F0%9F%9A%80;Building+Real+Products+that+Solve+Real+Problems;Node.js+%7C+React+%7C+PostgreSQL+%7C+TypeScript;First-Gen+Self-Taught+Developer+%F0%9F%A7%A0;5%3A30+AM+Coder.+Daily.+No+Days+Off.+%F0%9F%94%A5)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=full+stack+developer)](https://git.io/typing-svg)
 
 </div>
 

@@ -16,7 +16,6 @@ const nishant = {
   currentWork : ["WordBuddy 📚", "MessMate 🍱", "Portfolio Site 🌐"],
   learning    : ["TypeScript", "Docker", "System Design", "Advanced DSA"],
   askMeAbout  : ["Node.js", "Express", "PostgreSQL", "Supabase", "REST APIs"],
-  funFact     : "Nobody taught me to code. Just curiosity + 5:30 AM alarms 🧠",
   goal        : "SDE @ a Product Company — watch me get there 👀",
 };
 ```
